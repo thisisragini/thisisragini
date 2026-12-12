@@ -374,44 +374,21 @@ I am building an independent portfolio to demonstrate practical AI engineering c
 
 ---
 
+
 ## 🎓 Education
 
-### Bachelor of Technology — Computer Science & Engineering
-
-**Specialization:** Artificial Intelligence & Machine Learning
-
-**D. Y. Patil Agriculture & Technical University, Talsande**
-
+### Bachelor of Technology (B.Tech)
+**Computer Science and Engineering (AI & ML)**  
+D. Y. Patil Agriculture & Technical University, Talsande  
 2022 – 2026
 
-![CGPA](https://img.shields.io/badge/Overall_CGPA-7.58%2F10-007BFF?style=for-the-badge)
-![SGPA](https://img.shields.io/badge/Final_Year_SGPA-9.50%2F10-2EA043?style=for-the-badge)
+### Higher Secondary Certificate (HSC) – Class XII
+Khasdar S. D. Patil Vidyamandir and Junior College  
+June 2020 – May 2022
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=thisisragini&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF&include_all_commits=true" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=thisisragini&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thisisragini&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" alt="Most used programming languages"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thisisragini&bg_color=0d1117&color=58a6ff&line=007bff&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
-</div>
+### Secondary Education (Class X – CBSE)
+Yashwant International English Academy, Kolhapur  
+June 2008 – May 2020
 
 ---
 
